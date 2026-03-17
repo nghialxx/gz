@@ -77,7 +77,6 @@ const Game = {
             ctx.fillText(text, cx, cy + 20 + i * 16);
         });
         
-        // Button - centered
         const btnW = 120;
         const btnH = 28;
         ctx.fillStyle = '#fff';
@@ -85,8 +84,7 @@ const Game = {
         ctx.font = '500 10px "JetBrains Mono", "Fira Code", monospace';
         ctx.fillStyle = '#080808';
         ctx.fillText('START GAME', cx, cy + 89);
-        
-        // Update click handler for new button position
+
         this.startBtnRect = { x: cx - btnW/2, y: cy + 70, w: btnW, h: btnH };
         
         ctx.textAlign = 'left';
@@ -302,7 +300,6 @@ const Game = {
         ctx.fillText(`You reached Floor ${this.currentFloor}`, cx, cy + 15);
         ctx.fillText(`Kills: ${this.kills}`, cx, cy + 40);
         
-        // Button - centered
         const btnW = 100;
         const btnH = 28;
         ctx.fillStyle = '#fff';
@@ -310,8 +307,7 @@ const Game = {
         ctx.font = '500 10px "JetBrains Mono", "Fira Code", monospace';
         ctx.fillStyle = '#080808';
         ctx.fillText('RESTART', cx, cy + 89);
-        
-        // Update click handler for new button position
+
         this.restartBtnRect = { x: cx - btnW/2, y: cy + 70, w: btnW, h: btnH };
         
         ctx.textAlign = 'left';
@@ -319,11 +315,9 @@ const Game = {
     
     drawCrosshair() {
         const mousePos = Input.getMousePos();
-        
+
         this.ctx.strokeStyle = 'rgba(255, 255, 255, 0.7)';
         this.ctx.lineWidth = 1;
-        
-        // Crosshair
         this.ctx.beginPath();
         this.ctx.moveTo(mousePos.x - 10, mousePos.y);
         this.ctx.lineTo(mousePos.x - 4, mousePos.y);
@@ -334,8 +328,7 @@ const Game = {
         this.ctx.moveTo(mousePos.x, mousePos.y + 4);
         this.ctx.lineTo(mousePos.x, mousePos.y + 10);
         this.ctx.stroke();
-        
-        // Center dot
+
         this.ctx.fillStyle = '#00ffaa';
         this.ctx.beginPath();
         this.ctx.arc(mousePos.x, mousePos.y, 2, 0, Math.PI * 2);

@@ -12,7 +12,6 @@ class Weapon {
         this.lastFired = 0;
         this.isReloading = false;
         this.reloadStart = 0;
-        this.canShoot = true;
     }
     
     shoot(timestamp) {

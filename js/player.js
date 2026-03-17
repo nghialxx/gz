@@ -154,8 +154,7 @@ class Player {
         ctx.fillRect(eyeX, screenY + 8, 6, 6);
         
         ctx.fillStyle = '#000';
-        const pupilX = this.facingRight ? eyeX + 2 : eyeX + 2;
-        ctx.fillRect(pupilX, screenY + 10, 2, 3);
+        ctx.fillRect(eyeX + 2, screenY + 10, 2, 3);
         
         ctx.globalAlpha = 1;
         
